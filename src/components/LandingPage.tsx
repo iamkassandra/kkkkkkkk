@@ -442,34 +442,34 @@ export default function LandingPage({ products, onAdminToggle, addedProductId, c
   const getDoorSpecifications = () => {
     const specs = {
       cursor: {
-        warning: "Cursor has zero warnings regarding agent loops that eat credit tokens.",
-        scare: "A loop run inside .cursorrules can edit 18 files simultaneously, formatting important server files with mock arrays.",
-        remediation: "Applying the SHIPSAFE universal.cursorrules sets hard bounds limiting token writes to a single logical module, preventing bulk file corruption."
+        warning: "Unregulated multi-file execution authority within agentic sessions.",
+        scare: "Unconstrained model loops can perform synchronous edits across multiple files simultaneously, which can inadvertently rewrite system dependencies, introduce syntax failures, or modify architectural boundaries.",
+        remediation: "Deploying SHIPSAFE .cursorrules sets deterministic file-operation constraints, restricting agent transformations to target development scopes and verifying compilation before commits."
       },
       claude: {
-        warning: "Claude Code executes CLI terminals directly inside your machine.",
-        scare: "Under unvalidated prompt injections or bad test cycles, a simple prompt file can trigger recursive npm install crashes.",
-        remediation: "Mounting the SHIPSAFE emergency recovery guides configures bash sandboxes quickly to contain agent CLI overflows."
+        warning: "Direct CLI execution privileges within isolated environment contexts.",
+        scare: "Under unchecked iteration loops or recursive commands, model actions can trigger runaway dependency resolution runs or environment errors, resulting in workspace build issues.",
+        remediation: "Establishing SHIPSAFE isolated environment profiles creates clear sandboxing parameters, preventing uncontrolled nested CLI execution runs."
       },
       gemini: {
-        warning: "Gemini APIs can expose developer keys if process.env triggers aren't isolated.",
-        scare: "Dumping processes into standard client side files leaks raw AIzaSy credentials on modern repository inspectors.",
-        remediation: "Our server proxy blueprint templates keep API secrets secure on isolated web servers, preventing credential leaks."
+        warning: "Potential visibility of server-side credentials in client distributions.",
+        scare: "Prefixing sensitive API keys with exposed browser environment variables imports secret keys directly into the public client bundle, allowing target inspection via browser developer tools.",
+        remediation: "Deploying server-side express routing proxies isolates sensitive API transactions on backend servers, completely removing secret variables from public distribution bundles."
       },
       kaggle: {
-        warning: "Autonomous kaggle and web agents easily generate simulated dummy datasets when genuine API connections timeout.",
-        scare: "A database query failure might cause an agent to construct beautiful mock user pools that look functional in demos but crash with SQL exceptions on actual servers.",
-        remediation: "Our 'Do Not Break My App' exception checkpoints force genuine API failures to trigger active error logs."
+        warning: "Automated generation of synthetic data structures on connection bottlenecks.",
+        scare: "When authentic data endpoints become unresponsive, generative agents frequently mock working databases with artificial responses that pass individual front-end tests but fail strict production schema validations.",
+        remediation: "Applying the SHIPSAFE verified exception checkpoint protocol enforces strict backend validation, ensuring connection issues trigger explicit, human-manageable error signals."
       },
       webagent: {
-        warning: "Browser agents can bypass client input-form validations effortlessly.",
-        scare: "Because Web Agents simulate raw keystrokes directly on elements, they bypass normal state validations, spawning unvalidated SQL injection variables.",
-        remediation: "The SHIPSAFE operational manuals help you configure custom backend schema validations, sanitizing agent input arrays."
+        warning: "Keystroke-simulated client-side bypass of built-in interface rules.",
+        scare: "Browser-based models interact directly with DOM components, skipping standard browser validation scripts and sending un-sanitized client structures directly to active database listeners.",
+        remediation: "Deploying standardized server-side input sanitization layers guarantees that system queries are checked and validated prior to database insertion, regardless of the input methodology."
       },
       supabase: {
-        warning: "Supabase tables are completely open to public APIs unless explicit RLS policies are enabled.",
-        scare: "By default, new tables allow anyone on the internet to dispatch delete arrays simply by running anonymous client curls.",
-        remediation: "The 68-control Launch Scorecard provides pre-constructed Row Level Security templates to verify user record isolation is secure."
+        warning: "Open access permissions on newly provisioned relational database tables.",
+        scare: "Relational tables created during rapid onboarding schemas often omit Row-Level Security parameters, allowing public API client requests to modify, select, or delete sensitive relational database records.",
+        remediation: "Configuring the standard SHIPSAFE Row-Level Security ruleset restricts database operations strictly to authenticated user sessions, ensuring multi-tenant data isolation."
       }
     };
     return specs[activeDoor];
@@ -1613,21 +1613,21 @@ export default function LandingPage({ products, onAdminToggle, addedProductId, c
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                 <div className="bg-neutral-900/40 p-4 rounded-xl border border-neutral-850 space-y-2 text-[10px] font-mono">
-                  <span className="text-[#ef4444] font-bold">1. THE US$3,400 LOOP CRASH</span>
+                  <span className="text-[#ef4444] font-bold">1. RECURSIVE CLIENT DATABASE LOOPS</span>
                   <p className="text-neutral-400 leading-normal">
-                    An automated crawler script running an un-sanitized useEffect dependency on client startup compiled 42,000 recursive Firestore database reads in 9 minutes, locking developer subscriptions instantly.
+                    An un-sanitized layout hook running an un-memoized client-side fetch dependency can execute tens of thousands of continuous database queries on mounting, reaching rate limits and consuming active database quotas.
                   </p>
                 </div>
                 <div className="bg-neutral-900/40 p-4 rounded-xl border border-neutral-850 space-y-2 text-[10px] font-mono">
-                  <span className="text-[#ef4444] font-bold">2. EXPOSED API CREDENTIALS</span>
+                  <span className="text-[#ef4444] font-bold">2. EXPOSED ENDPOINT CREDENTIALS</span>
                   <p className="text-neutral-400 leading-normal">
-                    A junior dev agent published a client bundle containing private VITE_ prefixed OpenAI secrets on public repos, allowing bot filters on GitHub to hijack developer wallets in seconds.
+                    Publishing a client codebase bundle with exposed private environment variables on public source repositories allows automated crawlers to intercept active API secret keys within moments of ingestion.
                   </p>
                 </div>
                 <div className="bg-neutral-900/40 p-4 rounded-xl border border-neutral-850 space-y-2 text-[10px] font-mono">
-                  <span className="text-[#ef4444] font-bold">3. DUMMY MOCK LIARS</span>
+                  <span className="text-[#ef4444] font-bold">3. UNVERIFIED GENERATIVE FALLBACKS</span>
                   <p className="text-neutral-400 leading-normal">
-                    During a network glitch, a coding agent fabricated realistic working objects. The system claimed a purchase succeeded when it actually logged a 404 router exception, leaking product items for free.
+                    During transient connection bottlenecks, AI model fallbacks can synthesize highly realistic mock objects that simulate active payment endpoints without executing or verifying genuine transaction records.
                   </p>
                 </div>
               </div>
