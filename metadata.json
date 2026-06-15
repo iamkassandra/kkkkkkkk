@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SHIPSAFE Ai",
+  "description": "SHIPSAFE Ai gives founders, developers, freelancers, agencies, and AI-assisted builders the controls, tests, evidence requirements, and recovery systems needed to move from:\n\n“It appears to work.”\n\nto:\n\n“It has been tested, secured, verified, and prepared for launch.”\n\nYour AI-built app working is not proof that it is ready to launch.\n\nAi agents saying the task is complete is not evidence. Changed files, commands, tests, security results, acceptance criteria, and a recovery point are evidence.\n\nBrand Tone\n\nClear. Precise. Assured. Technically credible.\n\nNo hype.\n\nNo scare tactics.\n\nNo unsupported guarantees.\n\nNo generic AI language.\nTEST • SECURE • VERIFY • LAUNCH\n\nWe have developed   and enterprise production guardrails and launch-readiness assurance for AI-built applications.\nKnow whether your AI-built application is genuinely ready to launch—and fix what is not.\n\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
